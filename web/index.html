@@ -349,27 +349,27 @@
     // internal history in tests/landing-pricing.test.mjs, not here.
     const PRICING_ENDPOINT = 'https://tytus.traylinx.com/public/pricing';
 
-    // Bundled snapshot of the live values (2026-07-26). Used ONLY when the API
+    // Bundled snapshot of the live values (2026-12-31). Used ONLY when the API
     // is unreachable, so the page degrades to a stale-but-real ladder instead
     // of blanking. It must never be the thing that decides a price.
     const FALLBACK = {
       month: {
         region: { tax_copy: 'VAT included where applicable' },
         cards: [
-          { id: 'starter', name: 'Starter', self_serve: true, popular: false, tagline: 'One private server, your own AI keys.', price: { label: '€24' }, highlights: ['1× Server L (6 vCPU · 8 GB · 240 GB), EU-hosted', 'BYOK or SwitchAI Cloud — no managed AI bill', 'Pay-on-delivery: €0 today'] },
-          { id: 'starter_managed', name: 'Starter · Managed', self_serve: true, popular: false, tagline: 'A private server with managed AI included.', price: { label: '€49' }, highlights: ['1× Server L, EU-hosted', 'Managed Tytus AI (Lite) — no key to manage', 'One AI plan feeds your server'] },
-          { id: 'builder', name: 'Builder', self_serve: true, popular: true, tagline: 'The everyday build box: private server + more AI.', price: { label: '€89' }, highlights: ['1× Server L, EU-hosted', 'Managed Tytus AI (Pro) — more headroom', 'The most popular way to run Tytus'] },
-          { id: 'power', name: 'Power', self_serve: true, popular: false, tagline: 'One private box with the most managed AI.', price: { label: '€179' }, highlights: ['1× Server L, EU-hosted', 'Managed Tytus AI (Max) — top quota', 'Most AI throughput on a single private server'] }
+          { id: 'starter', name: 'Starter', self_serve: true, popular: false, tagline: 'One private server, your own AI keys.', price: { label: '€19' }, highlights: ['1× Server L (4 vCPU · 8 GB · 80 GB), EU-hosted', 'BYOK or SwitchAI Cloud — no managed AI bill', 'Pay-on-delivery: €0 today'] },
+          { id: 'starter_managed', name: 'Starter · Managed', self_serve: true, popular: false, tagline: 'A private server with managed AI included.', price: { label: '€44' }, highlights: ['1× Server L, EU-hosted', 'Managed Tytus AI (Lite) — no key to manage', 'One AI plan feeds your server'] },
+          { id: 'builder', name: 'Builder', self_serve: true, popular: true, tagline: 'The everyday build box: private server + more AI.', price: { label: '€84' }, highlights: ['1× Server L, EU-hosted', 'Managed Tytus AI (Pro) — more headroom', 'The most popular way to run Tytus'] },
+          { id: 'power', name: 'Power', self_serve: true, popular: false, tagline: 'One private box with the most managed AI.', price: { label: '€174' }, highlights: ['1× Server L, EU-hosted', 'Managed Tytus AI (Max) — top quota', 'Most AI throughput on a single private server'] }
         ]
       },
       year: {
         region: { tax_copy: 'VAT included where applicable' },
         annual: { enabled: true, refundable: false, consent_text: '' },
         cards: [
-          { id: 'starter', name: 'Starter', self_serve: true, popular: false, tagline: 'One private server, your own AI keys.', price: { label: '€269/yr' }, highlights: ['1× Server L (6 vCPU · 8 GB · 240 GB), EU-hosted', 'BYOK or SwitchAI Cloud — no managed AI bill', 'Pay-on-delivery: €0 today'] },
-          { id: 'starter_managed', name: 'Starter · Managed', self_serve: true, popular: false, tagline: 'A private server with managed AI included.', price: { label: '€538/yr' }, highlights: ['1× Server L, EU-hosted', 'Managed Tytus AI (Lite) — no key to manage', 'One AI plan feeds your server'] },
-          { id: 'builder', name: 'Builder', self_serve: true, popular: true, tagline: 'The everyday build box: private server + more AI.', price: { label: '€968/yr' }, highlights: ['1× Server L, EU-hosted', 'Managed Tytus AI (Pro) — more headroom', 'The most popular way to run Tytus'] },
-          { id: 'power', name: 'Power', self_serve: true, popular: false, tagline: 'One private box with the most managed AI.', price: { label: '€1968/yr' }, highlights: ['1× Server L, EU-hosted', 'Managed Tytus AI (Max) — top quota', 'Most AI throughput on a single private server'] }
+          { id: 'starter', name: 'Starter', self_serve: true, popular: false, tagline: 'One private server, your own AI keys.', price: { label: '€209/yr' }, highlights: ['1× Server L (4 vCPU · 8 GB · 80 GB), EU-hosted', 'BYOK or SwitchAI Cloud — no managed AI bill', 'Pay-on-delivery: €0 today'] },
+          { id: 'starter_managed', name: 'Starter · Managed', self_serve: true, popular: false, tagline: 'A private server with managed AI included.', price: { label: '€478/yr' }, highlights: ['1× Server L, EU-hosted', 'Managed Tytus AI (Lite) — no key to manage', 'One AI plan feeds your server'] },
+          { id: 'builder', name: 'Builder', self_serve: true, popular: true, tagline: 'The everyday build box: private server + more AI.', price: { label: '€908/yr' }, highlights: ['1× Server L, EU-hosted', 'Managed Tytus AI (Pro) — more headroom', 'The most popular way to run Tytus'] },
+          { id: 'power', name: 'Power', self_serve: true, popular: false, tagline: 'One private box with the most managed AI.', price: { label: '€1908/yr' }, highlights: ['1× Server L, EU-hosted', 'Managed Tytus AI (Max) — top quota', 'Most AI throughput on a single private server'] }
         ]
       }
     };
