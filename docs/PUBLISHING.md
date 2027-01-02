@@ -5,7 +5,7 @@ How the one-liner install flow works end-to-end, and what to do for each release
 ## The public surface
 
 ```
-https://get.traylinx.com/                  ← landing page (web/index.html)
+https://get.traylinx.com/                  ← leads to https://traylinx.com/ (web/index.html)
 https://get.traylinx.com/install.sh        ← macOS + Linux installer
 https://get.traylinx.com/install.ps1       ← Windows installer (experimental)
 https://github.com/traylinx/tytus-cli        ← source + issues
@@ -39,7 +39,7 @@ tytus-cli repo
 ├── install.sh               ← canonical install script
 ├── install.ps1              ← canonical Windows installer
 ├── web/
-│   ├── index.html           ← landing page
+│   ├── index.html           ← leads to https://traylinx.com/
 │   ├── install.sh  -> ../install.sh   (git symlink)
 │   ├── install.ps1 -> ../install.ps1  (git symlink)
 │   ├── _headers             ← Content-Type + security headers
